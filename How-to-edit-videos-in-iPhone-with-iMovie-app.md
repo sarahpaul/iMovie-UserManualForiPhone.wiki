@@ -1,0 +1,34 @@
+# Learn how to easily edit and make high-quality videos in your iPhone using iMovie app.
+
+## Steps:
+1. Open iMovie app.
+2. Tap 'Start New Project'
+3. Choose 'Movie' option 
+4. Select the required video from 'Media'
+5. Tap 'Create Movie'
+6. Tap done and then Press edit button to modify your video
+7. Press video in the bottom - A menu bar appears 
+    * Split- Allows to divide the video
+    * Detach-
+    * Duplicate- Allows to make copy 
+    * Delete- Can delete split parts or whole videos
+    * Scissor- helps to cut the video
+    * Timer- slow down or fast forward 
+    * Volume- sound of the video can be adjusted
+    * T-Subtitles for the video: A menu will appear. Choose from the wide range of subtitles, And write the required text in the video appearing above.
+    * Graphic option is also available
+8. Press the video and tap +
+    *  Moments, Video, Photos,Albums- Click the required folder and select the video or photo to be added. 
+       For advanced features:- click the required picture and tap the three dots on its side to select various options. For example, 'Picture 
+       in Picture' is a great tool to add transparent pictures to create water mark for the video.
+       Then Click the below video. Subsequently adjust the position, size and transparency in the upper video by clicking the respectives 
+       icons in the top video.
+   *  Back grounds- This option allows to select and an inbuilt picture to the movie background.
+   *  Audio- Enables to select background music
+   *  Camera- This option helps to capture video instantly and use them directly by clicking the 'Use Video' button.
+   *  Voiceover- It allows to give voice over for the videos. 
+   *  Files- Helps to add them to the movie
+
+9. To move a split part to any required position
+hold the respective video and move it upwards to lift it to the required position
+. 
