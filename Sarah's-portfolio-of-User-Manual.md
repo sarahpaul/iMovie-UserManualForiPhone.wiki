@@ -9,5 +9,5 @@ It helps to edit videos with ease.
 It enables to make high quality movies.
 
 ## How to edit movies using the iMovie app?
-Here is my User Manual
+
 
