@@ -1,10 +1,11 @@
 # Table of contents
 [Link to title](#Title-of-my-document)
 
-[Link to subtitle](##subtitle)
+[Link to subtitle](##subtitle-of-my-document)
 
 # Title of my document
-## subtitle
+
+## subtitle of my document
 Here is my User Manual
 
 
