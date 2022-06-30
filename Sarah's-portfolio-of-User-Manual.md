@@ -3,5 +3,5 @@
 Here is my User Manual
 
 
-| col1 | col2 | col3 |
-... | ... | ...
+| col1 | col2 | col3 | col4
+--- | --- | --- | ---
