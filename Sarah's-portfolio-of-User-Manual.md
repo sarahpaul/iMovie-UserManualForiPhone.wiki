@@ -7,3 +7,5 @@ Here is my User Manual
 --- | --- | --- | ---
 
 ![This is a cup.](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/cup.jpg)
+
+[pollysaru@gmail.com](mailto:pollysaru@gmail.com)
