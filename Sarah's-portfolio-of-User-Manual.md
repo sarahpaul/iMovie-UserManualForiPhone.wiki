@@ -1,11 +1,12 @@
 # Table of contents
-[Link to title](#Title-of-my-document)
+[What is use of iMovie App](#What-is-the-use-of-the-iMovie-app?)
 
-[Link to subtitle](#subtitle)
+[How to edit movies using the iMovie App](#How-to-edit-movies-using-the-iMovie-app?)
 
-# Title of my document
 
-## subtitle
+# What is the use of the iMovie app?
+
+## How to edit movies using the iMovie app?
 Here is my User Manual
 
 
