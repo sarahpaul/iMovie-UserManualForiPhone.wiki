@@ -11,7 +11,7 @@ It is an application by Apple to edit videos. It is preinstalled and it enables 
 6. Tap done. 
 7. You are now ready to edit your video.
   
-## Learn how to edit videos using iMovie app
+## Task2: Learn how to edit videos using iMovie app
 1. Click edit button 
 2. Press the video in the bottom - A menu bar appears at the bottom part
  
@@ -27,7 +27,9 @@ It is an application by Apple to edit videos. It is preinstalled and it enables 
     * Volume- sound of the video can be adjusted
     * T-Subtitles for the video: A menu will appear. Choose from the wide range of subtitles, And write the required text in the video appearing above.
     * Graphic option is also available
-3. Press the video and tap +
+3. You can select the options according to your need
+## Task3: How to add additional things to your edited video
+1. Press the video and tap +
 ### The components of the screen
     *  Moments/Video/Photos/Albums- Click the required folder and select the video or photo to be added. 
        For advanced features:- click the required picture and tap the three dots on its side to select various options. For example, 'Picture 
