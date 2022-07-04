@@ -5,8 +5,8 @@
 
 
 # What is the use of the iMovie app?
-It helps to edit videos with ease.
-It enables to make high quality movies.
+
+It enables editing and making high-quality movie-style videos with ease.
 
 ## How to edit movies using the iMovie app?
 
