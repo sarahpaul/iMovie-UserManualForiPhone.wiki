@@ -43,5 +43,5 @@ It is a preinstalled application owned by Apple. It enables the editing and maki
    *  Files- Helps to add them to the movie
 
 9. To move a split part to any required position
-hold the respective video and move it upwards to lift it to the required position
+hold the respective video and drag to the required position
 . 
