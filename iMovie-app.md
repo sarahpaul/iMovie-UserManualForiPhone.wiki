@@ -32,6 +32,7 @@ It is the editing app by Apple to make movie-style videos with ease.
   
 ## Task3: How to add additional features 
 1. Select the desired video and tap + to avail the features appearing on the screen
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Picture%20in%20Picture%20.jpg)
 ### The components in the screen
     *  Moments/Video/Photos/Albums- Enables to add the required footage.
        For advanced features:- Select the footage and tap the options: 
