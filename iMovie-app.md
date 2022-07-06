@@ -14,8 +14,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 ## Task2: Learn how to edit videos using the iMovie app
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
-3. Tap the video in the timeline and select from the menubar, appearing at the bottom of the screen.
-
+3.  Tap the video in the timeline. Start editing by selecting the required tools from the menubar at the bottom of the screen.
  
 ### The components of the menu bar:
 (paste screenshot here)
@@ -25,17 +24,17 @@ It is the editing app by Apple to make movie-style videos with ease.
     * Duplicate- Allows making a copy of the selected footage. 
     * Delete- Enables the removal of the selected clip.
     * Timer- Allows to slow down or fast forward your video.
-    * Volume- Helps to adjust the sound of the video.
-    * T-Enables to add texts and titles to your video. You can choose a text style from the options and click Edit in the preview screen to write your text.
+    * Volume- Helps to adjust the sound of your footage.
+    * T-Enables to add texts and titles to your video. You can choose a text style from the available options and click Edit in the preview screen to write your text.
     * Filters- Enables to add that extra magic to your footage.
   
-## Task3: How to add additional features to your footage
-1. Select the required video and tap +
-### The components of the screen
+## Task3: How to add additional features 
+1. Select the desired video and tap + to avail the features appearing in the screen
+### The components in the screen
     *  Moments/Video/Photos/Albums- Enables to add the required footage.
        For advanced features:- Select the footage and tap the options: 
          > Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project.
-           Tap the option, and the selected picture will get added to the timeline. You can drag it to your desired length. Then adjust the 
+           It adds the selected picture to your timeline. You can drag it to your desired length. Then adjust the 
            position, size and transparency(for transparent images) by clicking the respective icons on the preview screen.
          > Cutaway-
          > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
