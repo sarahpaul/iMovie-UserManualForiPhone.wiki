@@ -3,6 +3,7 @@
 It is the editing app by Apple to make movie-style videos with ease.
 
 ## Task1: How to start your first project using the iMovie app on your iPhone
+
 1. Open the iMovie app.
 2. Tap 'Start New Project'.
 3. Choose the 'Movie' option. 
