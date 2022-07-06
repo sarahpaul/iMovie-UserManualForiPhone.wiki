@@ -12,6 +12,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 7. You are ready to transform your raw footage into a compelling visual treat.
   
 ## Task2: Learn how to edit videos using the iMovie app
+
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
 3. Tap the video in the timeline. Start editing by selecting the required tools from the menubar at the bottom of the screen.
