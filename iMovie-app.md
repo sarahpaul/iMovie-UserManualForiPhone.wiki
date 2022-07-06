@@ -14,7 +14,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 ## Task2: Learn how to edit videos using the iMovie app
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
-3.  Tap the video in the timeline. Start editing by selecting the required tools from the menubar at the bottom of the screen.
+3. Tap the video in the timeline. Start editing by selecting the required tools from the menubar at the bottom of the screen.
  
 ### The components of the menu bar:
 (paste screenshot here)
@@ -25,11 +25,11 @@ It is the editing app by Apple to make movie-style videos with ease.
     * Delete- Enables the removal of the selected clip.
     * Timer- Allows to slow down or fast forward your video.
     * Volume- Helps to adjust the sound of your footage.
-    * T-Enables to add texts and titles to your video. You can choose a text style from the available options and click Edit in the preview screen to write your text.
+    * T-Enables to add texts and titles to your video. You can choose a text style from the available options and click Edit on the preview screen to write your text.
     * Filters- Enables to add that extra magic to your footage.
   
 ## Task3: How to add additional features 
-1. Select the desired video and tap + to avail the features appearing in the screen
+1. Select the desired video and tap + to avail the features appearing on the screen
 ### The components in the screen
     *  Moments/Video/Photos/Albums- Enables to add the required footage.
        For advanced features:- Select the footage and tap the options: 
@@ -50,7 +50,8 @@ It is the editing app by Apple to make movie-style videos with ease.
 3. Tap the reverse button to erase any unwanted action 
 4. To crop- Select the footage and then tap the plus icon on the preview screen to zoom in or zoom out
 5. Transitions- Select the transition and choose the option you want
-6. To reverse the movement of images> select the required image in the timeline>Tap 'Ken Burns Enabled' so as to disable in the preview 
-   screen.
-7. Click done, and then you can tap the export button to upload your edited video to your photo app or to your desired location. 
+6. To reverse the movement of images> select the required image in the timeline>Tap 'Ken Burns Enabled' in the preview 
+   screen to disable it.
+7. Click done, and tap the export button to upload your edited video to your photo app or your desired location. 
+ 
  
