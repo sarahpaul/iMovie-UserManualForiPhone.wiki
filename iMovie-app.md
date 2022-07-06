@@ -50,6 +50,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 3. Tap the reverse button to erase any unwanted action 
 4. To crop- Select the footage and then tap the plus icon on the preview screen to zoom in or zoom out
 5. Transitions- Select the transition and choose the option you want
-6. To reverse the movement of images> select the required image in the timeline>Tap it to disable 'Ken Burns Enabled' in the preview screen.
-7. Click done, and then you can tap the export button to upload your edited video to your photo app or your desired location. 
+6. To reverse the movement of images> select the required image in the timeline>Tap 'Ken Burns Enabled' so as to disable in the preview 
+   screen.
+7. Click done, and then you can tap the export button to upload your edited video to your photo app or to your desired location. 
  
