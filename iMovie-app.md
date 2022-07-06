@@ -1,19 +1,21 @@
 # iMovie app: a QuickStart guide
 ## Concept: What is iMovie app?
-It is a preinstalled application owned by Apple. It enables the editing and making of high-quality movie-style videos with ease. 
+It is the editing app by Apple to make movie-style videos with ease.
 
-## Task1: How to start your first project using iMovie app in your iPhone
+## Task1: How to start your first project using iMovie app on your iPhone
 1. Open iMovie app.
 2. Tap 'Start New Project'
 3. Choose 'Movie' option 
 4. Select the required video from 'Media'
 5. Tap 'Create Movie'
 6. Tap done. 
-7. You are now ready to edit your video.
+7. You are ready to transform your raw footage into a compelling visual treat.
   
-## Task2: Learn how to edit videos using iMovie app
-1. Click edit button 
-2. Press the video in the bottom - A menu bar appears at the bottom part
+## Task2: Learn how to edit videos using the iMovie app
+1. Click the Edit button 
+2. Tap the video in the timeline
+3. Position the playhead to where you want in the timeline- A menu bar appears towards the bottom of the screen.
+
  
 ### The components of the menu bar:
 (paste screenshot here)
