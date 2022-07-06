@@ -19,7 +19,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 3. Tap the video in the timeline. Start editing by selecting the required tools from the menubar at the bottom of the screen.
  
 ### The components of the menu bar:
-(paste screenshot here)
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%20Components.jpg)
 
     * Split- Enables to divide the video.
     * Detach- Helps to detach the audio from the clip.
