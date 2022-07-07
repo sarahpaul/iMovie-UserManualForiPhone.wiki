@@ -71,7 +71,7 @@ It is the editing app by Apple to make movie-style videos with ease.
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color1.jpg)                   
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color1.jpg) https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color2.jpg                   
      *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
         add them.
      *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
@@ -79,7 +79,7 @@ It is the editing app by Apple to make movie-style videos with ease.
      *  Files- Helps to add them to the movie.
 
 
-2. To rearrange your video, hold the respective clip and drag it to the required position.
+2. To rearrange your video, Position the header to the left of the desired clip. Then hold and drag it to the required position.
 3. Tap the reverse button to erase any unwanted action 
 4. To crop- Select the footage and then tap the plus icon on the preview screen to zoom in or zoom out
 5. Transitions- Select the transition and choose the option you want
