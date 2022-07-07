@@ -18,7 +18,9 @@ It is the editing app by Apple to make movie-style videos with ease.
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
 3. Tap the video in the timeline. You will see multiple options appearing at the bottom of the screen. Depending on what you need, select accordingly the required tools from the menubar. 
- 
+
+
+
 ### The components of the menu bar:
     * Split- Enables you to divide the video.
     * Detach- Helps you to separate the audio from the clip.
