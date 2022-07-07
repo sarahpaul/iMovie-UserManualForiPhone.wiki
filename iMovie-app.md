@@ -39,8 +39,8 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%20Components.jpg)                                                
 
-    *  Moments/Video/Photos/Albums- Enables you to add the desired footage. For advanced features>Select the
-       footage and tap the three dots for the options: 
+    *  Moments/Video/Photos/Albums- Enables you to add the desired footage.
+       For advanced features>Select the footage and tap the three dots for the options: 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
@@ -53,8 +53,7 @@ It is the editing app by Apple to make movie-style videos with ease.
             > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
               in the preview screen.
             > Green/Blue Screen-Allows you to blend two images. The footage will get added above the timeline.
-              Select it and tap the preview 
-              screen to make footage go transparent.
+              Select it and tap the preview screen to make footage go transparent.
      *  Backgrounds- Allows you to add backdrop such as Pattern, Gradient or solid colours. You can add
         footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
         For advanced features: Select the backdrop from the timeline > Click colour icon in the 
