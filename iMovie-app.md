@@ -36,8 +36,13 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 1. Tap + to avail the features appearing on the screen
 ### The components in the screen
-    *  Moments/Video/Photos/Albums- Enables you to add the required footage.
-       For advanced features:- Select the footage and tap the options: 
+
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%20Components.jpg)
+
+    *  Moments/Video/Photos/Albums- Enables you to add the desired footage.
+
+
+       For advanced features:- Select the footage and tap the three dots for the options: 
          > Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project.
            It adds the selected picture to your timeline. You can drag it to your desired length. Then adjust the 
            position, size and transparency(for transparent images) by clicking the respective icons on the preview screen.
