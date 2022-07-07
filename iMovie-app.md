@@ -28,8 +28,8 @@ It is the editing app by Apple to make movie-style videos with ease.
     * Delete- Enables you to remove a selected clip.
     * Timer- Allows you to slow down or fast forward your video.
     * Volume- Helps you to adjust the sound of your footage.
-    * T-Enables you to add texts and titles to your video. You can choose a text style from the available options and click 'Edit' on the 
-      preview screen to write your text.
+    * T- Enables you to add texts and titles to your video. You can choose a text style from the available
+      options and click 'Edit' on the preview screen to write your text.
     * Filters- Enables you to add that extra magic to your footage.
   
 ## Task3: How to add additional features 
@@ -39,25 +39,29 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%20Components.jpg)                                                
 
-    *  Moments/Video/Photos/Albums- Enables you to add the desired footage. For advanced features>Select the footage and tap the three dots 
-       for the options: 
+    *  Moments/Video/Photos/Albums- Enables you to add the desired footage. For advanced features>Select the
+       footage and tap the three dots for the options: 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
-            > Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project.
-              It adds the selected picture to your timeline. You can drag it to your desired length. Then adjust the 
-              position, size and transparency(for transparent images) by clicking the respective icons on the preview screen.
-            > Cutaway-Allows you to insert a footage over another. This feature enables you to focus on cutaway clip while the audio of 
-              the main footage plays in the background.
-            > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
-            > Green/Blue Screen-Allows you to blend two images. The footage will get added above the timeline. Select it and tap the preview 
+            > Picture in Picture- Enables placing an image inside your video. It is a great tool to
+              watermark your project.It adds the selected picture to your timeline. You can drag it
+              to your desired length. Then adjust the position, size and transparency(for transparent
+              images) by clicking the respective icons on the preview screen.
+            > Cutaway-Allows you to insert a footage over another. This feature enables you to focus on
+              cutaway clip while the audio of the main footage plays in the background.
+            > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
+              in the preview screen.
+            > Green/Blue Screen-Allows you to blend two images. The footage will get added above the timeline.
+              Select it and tap the preview 
               screen to make footage go transparent.
-     *  Backgrounds- Allows you to add backdrop such as Pattern, Gradient or solid colours. You can add footages to this 
-        as Picture in Picture or SplitScreen or Green/Blue screen.
+     *  Backgrounds- Allows you to add backdrop such as Pattern, Gradient or solid colours. You can add footages  
+        to this as Picture in Picture or SplitScreen or Green/Blue screen.
         For advanced features: Select the backdrop from the timeline > Click colour icon in the 
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
-     *  Audio- Enables to add built-in background music and sound effects. You can also access your files and add them.
+     *  Audio- Enables to add built-in background music and sound effects. You can also access your files and add
+        them.
      *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
      *  Voiceover- It allows you to add narration or sound-track for the selected footage. 
      *  Files- Helps to add them to the movie.
