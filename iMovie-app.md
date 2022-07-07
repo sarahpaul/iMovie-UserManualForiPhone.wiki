@@ -64,7 +64,7 @@ It is the editing app by Apple to make movie-style videos with ease.
             > Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap
               the preview screen to make footage go transparent.
 
-
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
      *  Backgrounds- Allows you to choose from a variety of backdrops such as Patterns, Gradients and solid colours. You can add
         footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
