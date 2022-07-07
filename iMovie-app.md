@@ -46,6 +46,9 @@ It is the editing app by Apple to make movie-style videos with ease.
          > Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project.
            It adds the selected picture to your timeline. You can drag it to your desired length. Then adjust the 
            position, size and transparency(for transparent images) by clicking the respective icons on the preview screen.
+
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInPic.jpg)
+
          > Cutaway-Allows you to insert a footage over another video. You can make them fade in and out or even transparent. This feature 
            enables you to focus on cutaway image while the audio of the main clip plays in the background.
          > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
