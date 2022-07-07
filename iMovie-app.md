@@ -54,16 +54,15 @@ It is the editing app by Apple to make movie-style videos with ease.
               to your desired length. Then adjust the position, size and transparency(for transparent
               images) by clicking the respective icons on the preview screen.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP3.jpg)
+
             > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
               in the preview screen.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/SplitScreen.jpg)
 
             > Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap
               the preview screen to make footage go transparent.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GreenBlue.jpg)
+
 
      *  Backgrounds- Allows you to choose from a variety of backdrops such as Patterns, Gradients and solid colours. You can add
         footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
