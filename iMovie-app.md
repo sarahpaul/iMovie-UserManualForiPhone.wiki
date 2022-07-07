@@ -54,6 +54,7 @@ It is the editing app by Apple to make movie-style videos with ease.
    *  Voiceover- It allows you to add narration or sound-track for the selected footage. 
    *  Files- Helps to add them to the movie.
 
+
 2. To rearrange your video, hold the respective clip and drag it to the required position.
 3. Tap the reverse button to erase any unwanted action 
 4. To crop- Select the footage and then tap the plus icon on the preview screen to zoom in or zoom out
