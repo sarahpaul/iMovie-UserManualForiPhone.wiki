@@ -59,6 +59,7 @@ It is the editing app by Apple to make movie-style videos with ease.
             > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
               in the preview screen.
 
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/SplitScreen2.jpg)
 
             > Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap
               the preview screen to make footage go transparent.
