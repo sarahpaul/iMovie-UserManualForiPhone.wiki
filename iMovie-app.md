@@ -36,12 +36,14 @@ It is the editing app by Apple to make movie-style videos with ease.
          > Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project.
            It adds the selected picture to your timeline. You can drag it to your desired length. Then adjust the 
            position, size and transparency(for transparent images) by clicking the respective icons on the preview screen.
-         > Cutaway-
+         > Cutaway-Allows you to insert a footage over another video. You can make them fade in and out or even transparent. This feature 
+           enables you to focus on cutaway image while the audio of the main clip plays in the background.
          > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
-         > Green/Blue Screen-Allows you to substitute an image as the background for any desired footage. But the picture 
-           should have a solid colour background
+         > Green/Blue Screen-Allows you to substitute an image as the background for any desired footage. But the image 
+           should have a green or blue backdrop. 
 
-   *  Backgrounds- (Allows to select an in-built picture to the movie background.)
+
+   *  Backgrounds-Allows you to select an in-built picture.
    *  Audio- Enables to add built-in background music and sound effects. You can also access your files and add them.
    *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
    *  Voiceover- It allows you to add narration or sound-track for the selected footage. 
