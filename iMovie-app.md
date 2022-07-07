@@ -71,7 +71,8 @@ It is the editing app by Apple to make movie-style videos with ease.
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color1.jpg) https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color2.jpg                   
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color1.jpg)  ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color2.jpg)
+
      *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
         add them.
      *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
