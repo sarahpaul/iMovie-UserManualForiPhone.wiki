@@ -66,8 +66,8 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
-     *  Backgrounds- Allows you to choose from a variety of backdrops such as Patterns, Gradients and solid colours. You can add
-        footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
+     *  Backgrounds- Allows you to choose from a variety of backdrops such as Patterns, Gradients and solid
+        colours. You can add footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
         For advanced features: Select the backdrop from the timeline > Click colour icon in the 
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
