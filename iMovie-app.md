@@ -19,7 +19,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
 3. Tap the video in the timeline. You will see multiple options appearing at the bottom of the screen. Depending on what you need, select accordingly the required tools from the menubar. 
 
-
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%202.jpg)
 
 ### The components of the menu bar:
     * Split- Enables you to divide the video.
@@ -33,7 +33,8 @@ It is the editing app by Apple to make movie-style videos with ease.
     * Filters- Enables you to add that extra magic to your footage.
   
 ## Task3: How to add additional features 
-1. Select the desired video and tap + to avail the features appearing on the screen
+
+1. Tap + to avail the features appearing on the screen
 ### The components in the screen
     *  Moments/Video/Photos/Albums- Enables you to add the required footage.
        For advanced features:- Select the footage and tap the options: 
