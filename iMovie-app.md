@@ -46,15 +46,15 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
+            
+            > Cutaway-Allows you to insert a footage over another. This feature enables you to focus on
+              cutaway clip while the audio of the main footage plays in the background.
             > Picture in Picture- Enables placing an image inside your video. It is a great tool to
               watermark your project. Select picture in your timeline, You can drag it
               to your desired length. Then adjust the position, size and transparency(for transparent
               images) by clicking the respective icons on the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP3.jpg)
-
-            > Cutaway-Allows you to insert a footage over another. This feature enables you to focus on
-              cutaway clip while the audio of the main footage plays in the background.
             > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
               in the preview screen.
 
@@ -71,8 +71,6 @@ It is the editing app by Apple to make movie-style videos with ease.
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color1.jpg)  ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Color2.jpg)
-
      *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
         add them.
      *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
@@ -80,7 +78,7 @@ It is the editing app by Apple to make movie-style videos with ease.
      *  Files- Helps to add them to the movie.
 
 
-2. To rearrange your video, Position the header to the left of the desired clip. Then hold and drag it to the required position.
+2. To rearrange your video, Position the playhead to the left of the desired clip. Then hold the video and drag it to the required position.
 3. Tap the reverse button to erase any unwanted action 
 4. To crop- Select the footage and then tap the plus icon on the preview screen to zoom in or zoom out
 5. Transitions- Select the transition and choose the option you want
