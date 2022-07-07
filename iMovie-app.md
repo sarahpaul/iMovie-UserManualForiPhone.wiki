@@ -6,12 +6,15 @@ It is the editing app by Apple to make movie-style videos with ease.
 1. Open the iMovie app.
 2. Tap 'Start New Project'.
 3. Choose the 'Movie' option. 
+
+![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/First%20Screen.jpg)
+
 4. Select the desired videos from 'Media'.
 5. Tap 'Create Movie'.
-6. Tap 'Done'. 
-  
+6. Tap 'Done'.
+
 ## Task2: Learn how to transform your raw footage into a compelling visual treat
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Playhead.jpg)
+
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
 3. Tap the video in the timeline. You will see multiple options appearing at the bottom of the screen. Depending on what you need, select accordingly the required tools from the menubar. 
