@@ -55,13 +55,13 @@ It is the editing app by Apple to make movie-style videos with ease.
             > Green/Blue Screen-Allows you to blend two images. The footage will get added above the timeline.
               Select it and tap the preview 
               screen to make footage go transparent.
-     *  Backgrounds- Allows you to add backdrop such as Pattern, Gradient or solid colours. You can add footages  
-        to this as Picture in Picture or SplitScreen or Green/Blue screen.
+     *  Backgrounds- Allows you to add backdrop such as Pattern, Gradient or solid colours. You can add
+        footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
         For advanced features: Select the backdrop from the timeline > Click colour icon in the 
         preview screen> One or more icon will pop up depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
-     *  Audio- Enables to add built-in background music and sound effects. You can also access your files and add
-        them.
+     *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
+        add them.
      *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
      *  Voiceover- It allows you to add narration or sound-track for the selected footage. 
      *  Files- Helps to add them to the movie.
