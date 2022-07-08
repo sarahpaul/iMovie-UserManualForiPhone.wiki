@@ -58,16 +58,15 @@ It is the inbuilt video editor from Apple.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/SplitScreen2.jpg)
 
-4. Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap the preview screen to make footage go transparent.
+4. Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap the preview screen to make the footage go transparent.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
 * Backgrounds- This allows you to choose from different backdrops such as Patterns, Gradients and solid colours. You can add footage to this 
   as, Picture in Picture, SplitScreen or Green/Blue screen. 
 
-  For advanced features: Select the backdrop from the timeline > Click the colour 
-  icon in the preview screen> One or more colour icons will popup depending on the background selected> Click the respective icons to access 
-  the popup menu to adjust its colour.
+  For advanced features: Select the backdrop from the timeline > Click the colour icon in the preview screen> One or more colour icons will 
+  popup depending on the background selected> Click the respective icons to access the popup menu to adjust its colour.
 * Audio- Enables to add built-in background music and sound effects. You can also access your files and add them.
 * Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
 * Voiceover- It allows you to add narration or sound-track for the selected footage. 
