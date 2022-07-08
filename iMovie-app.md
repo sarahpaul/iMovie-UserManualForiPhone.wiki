@@ -24,9 +24,9 @@ It is the editing app by Apple to make movie-style videos with ease.
 ### The components of the menu bar:
     * Split- Enables you to divide the video.
     * Detach- Helps you to separate the audio from the clip.
-    * Duplicate- Allows you to make a copy of the selected footage. 
+    * Duplicate- This allows you to make a copy of the selected footage. 
     * Delete- Enables you to remove a selected clip.
-    * Timer- Allows you to slow down or fast forward your video.
+    * Timer- This allows you to slow down or fast forward your video.
     * Volume- Helps you to adjust the sound of your footage.
     * T- Enables you to add texts and titles to your video. You can choose a text style from the available
       options and click 'Edit' on the preview screen to write your text.
@@ -47,7 +47,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
             
-            > Cutaway- Allows you to insert footage over another. This feature enables you to focus 
+            > Cutaway- This allows you to insert footage over another. This feature enables you to focus 
               on the cutaway clip while the audio of the main footage plays in the background.
             > Picture in Picture- Enables placing an image inside your video. It is a great tool to
               watermark your project. Select the 'Picture in Picture' clip in your timeline. You can
@@ -66,11 +66,11 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
-     *  Backgrounds- Allows you to choose from different backdrops such as Patterns, Gradients and solid
+     *  Backgrounds- This allows you to choose from different backdrops such as Patterns, Gradients and solid
         colours. You can add footage to this as, Picture in Picture, SplitScreen or Green/Blue screen.
         For advanced features: Select the backdrop from the timeline > Click the colour icon in the 
         preview screen> One or more colour icons will popup depending on the background selected> 
-        Click the respective icons to access the pop up menu to adjust its colour.
+        Click the respective icons to access the popup menu to adjust its colour.
 
      *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
         add them.
