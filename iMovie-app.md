@@ -1,4 +1,4 @@
-# iMovie app: a QuickStart guide
+# iMovie app: A QuickStart guide
 ## Concept: What is the iMovie app?
 It is the editing app by Apple to make movie-style videos with ease.
 
