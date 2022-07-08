@@ -54,7 +54,6 @@ It is the inbuilt video editor from Apple.
               drag it to your desired length. Then adjust the position, size and transparency(for 
               transparent images) by clicking the respective icons on the preview screen.
 
-![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PIP3.jpg)
 
             > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
               in the preview screen.
