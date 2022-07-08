@@ -1,6 +1,6 @@
 # iMovie App: A Quickstart Guide
 ## Concept: What is the iMovie app?
-It is the editing app by Apple to make movie-style videos with ease.
+It is the inbuilt video editor from Apple.
 
 ## Task1: How to start your first project using the iMovie app on your iPhone
 1. Open the iMovie app.
