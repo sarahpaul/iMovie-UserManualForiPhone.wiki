@@ -23,15 +23,15 @@ It is the inbuilt video editor from Apple.
 
 ### The components of the menu bar:
 
-     1. Split- Enables you to divide the video.
-     2. Detach- Helps you to separate the audio from the clip.
-     3. Duplicate- This allows you to make a copy of the selected footage. 
-     4. Delete- Enables you to remove a selected clip.
-     5. Timer- This allows you to slow down or fast forward your video.
-     6. Volume- Helps you to adjust the sound of your footage.
-     7. T- Enables you to add texts and titles to your video. You can choose a text style from the available options and click 'Edit' on the 
-        preview screen to write your text.
-     8. Filters- Enables you to add that extra magic to your footage.
+Split- Enables you to divide the video.
+Detach- Helps you to separate the audio from the clip.
+Duplicate- This allows you to make a copy of the selected footage. 
+Delete- Enables you to remove a selected clip.
+Timer- This allows you to slow down or fast forward your video.
+Volume- Helps you to adjust the sound of your footage.
+T- Enables you to add texts and titles to your video. You can choose a text style from the available options and click 'Edit' on the 
+preview screen to write your text.
+Filters- Enables you to add that extra magic to your footage.
   
 ## Task3: How to add additional features 
 
