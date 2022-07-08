@@ -64,6 +64,7 @@ It is the inbuilt video editor from Apple.
 
 * Backgrounds- This allows you to choose from different backdrops such as Patterns, Gradients and solid colours. You can add footage to this 
   as, Picture in Picture, SplitScreen or Green/Blue screen. 
+
   For advanced features: Select the backdrop from the timeline > Click the colour 
   icon in the preview screen> One or more colour icons will popup depending on the background selected> Click the respective icons to access 
   the popup menu to adjust its colour.
