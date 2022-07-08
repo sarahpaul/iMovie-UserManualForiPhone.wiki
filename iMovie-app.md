@@ -1,4 +1,4 @@
-# iMovie App For iPhone: A Quickstart Guide
+# iMovie Quickstart Guide for iPhone
 ## Concept: What is iMovie app?
 It is the inbuilt video editor from Apple.
 
