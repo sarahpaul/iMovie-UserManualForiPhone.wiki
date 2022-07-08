@@ -46,33 +46,30 @@ It is the inbuilt video editor from Apple.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
->Cutaway- This allows you to insert footage over another. This feature enables you to focus on the cutaway clip while the audio of the main 
- footage plays in the background.
->Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project. Select the 'Picture in Picture' 
- clip in your timeline. You can drag it to your desired length. Then adjust the position, size and transparency(for transparent images) by 
- clicking the respective icons on the preview screen.
+1. Cutaway- This allows you to insert footage over another. This feature enables you to focus on the cutaway clip while the audio of the main 
+   footage plays in the background.
+2. Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project. Select the 'Picture in 
+   Picture' clip in your timeline. You can drag it to your desired length. Then adjust the position, size and transparency(for transparent 
+   images) by clicking the respective icons on the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Pip3.jpg)
 
->Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
+3. Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/SplitScreen2.jpg)
 
->Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap the preview screen to make footage go transparent.
+4. Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap the preview screen to make footage go transparent.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
-     *  Backgrounds- This allows you to choose from different backdrops such as Patterns, Gradients and solid
-        colours. You can add footage to this as, Picture in Picture, SplitScreen or Green/Blue screen.
-        For advanced features: Select the backdrop from the timeline > Click the colour icon in the 
-        preview screen> One or more colour icons will popup depending on the background selected> 
-        Click the respective icons to access the popup menu to adjust its colour.
-
-     *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
-        add them.
-     *  Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
-     *  Voiceover- It allows you to add narration or sound-track for the selected footage. 
-     *  Files- Helps to add them to the movie.
+* Backgrounds- This allows you to choose from different backdrops such as Patterns, Gradients and solid colours. You can add footage to this 
+  as, Picture in Picture, SplitScreen or Green/Blue screen. For advanced features: Select the backdrop from the timeline > Click the colour 
+  icon in the preview screen> One or more colour icons will popup depending on the background selected> Click the respective icons to access 
+  the popup menu to adjust its colour.
+* Audio- Enables to add built-in background music and sound effects. You can also access your files and add them.
+* Camera- Helps to capture video instantly and use them directly by clicking the 'Use Video' button.
+* Voiceover- It allows you to add narration or sound-track for the selected footage. 
+* Files- Helps to add them to the movie.
 
 
 2. To rearrange your video, Position the playhead to the left of the desired clip. Then hold the video and drag it to the required position.
