@@ -30,7 +30,7 @@ It is the inbuilt video editor from Apple.
 * Timer- This allows you to slow down or fast forward your video.
 * Volume- Helps you to adjust the sound of your footage.
 * T- Enables you to add texts and titles to your video. You can choose a text style from the available options and click 'Edit' on the 
-* preview screen to write your text.
+  preview screen to write your text.
 * Filters- Enables you to add that extra magic to your footage.
   
 ## Task3: How to add additional features 
@@ -40,30 +40,25 @@ It is the inbuilt video editor from Apple.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%20Components.jpg)                                                
 
-    *  Moments/Video/Photos/Albums- Enables you to add the desired footage.
+* Moments/Video/Photos/Albums- Enables you to add the desired footage.
 
-       For advanced features: Click the desired footage in the timeline and tap +. Then select the clip you
-       want and tap the three dots for the options: 
+  For advanced features: Click the desired footage in the timeline and tap +. Then select the clip you want and tap the three dots for the options: 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
-            
-            > Cutaway- This allows you to insert footage over another. This feature enables you to focus 
-              on the cutaway clip while the audio of the main footage plays in the background.
-            > Picture in Picture- Enables placing an image inside your video. It is a great tool to
-              watermark your project. Select the 'Picture in Picture' clip in your timeline. You can
-              drag it to your desired length. Then adjust the position, size and transparency(for 
-              transparent images) by clicking the respective icons on the preview screen.
+>Cutaway- This allows you to insert footage over another. This feature enables you to focus on the cutaway clip while the audio of the main 
+ footage plays in the background.
+>Picture in Picture- Enables placing an image inside your video. It is a great tool to watermark your project. Select the 'Picture in Picture' 
+ clip in your timeline. You can drag it to your desired length. Then adjust the position, size and transparency(for transparent images) by 
+ clicking the respective icons on the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Pip3.jpg)
 
-            > Split Screen- Accommodates two footage simultaneously. You can adjust the position and size
-              in the preview screen.
+>Split Screen- Accommodates two footage simultaneously. You can adjust the position and size in the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/SplitScreen2.jpg)
 
-            > Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap
-              the preview screen to make footage go transparent.
+>Green/Blue Screen-Allows you to blend two images. Select the footage in the timeline and tap the preview screen to make footage go transparent.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
