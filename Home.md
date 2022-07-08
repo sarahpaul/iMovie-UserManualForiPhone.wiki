@@ -1,1 +1,1 @@
-Welcome to the iMovie-UserManualForiPhone wiki!
+Welcome to iMovie app for iPhone: A quickstart guide wiki!
