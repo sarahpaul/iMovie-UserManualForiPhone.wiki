@@ -17,7 +17,7 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 1. Click the Edit button 
 2. Position the playhead by dragging it to your desired position in the timeline. You can also do this using Play and Pause button.
-3. Tap the video in the timeline. You will see multiple options appearing at the bottom of the screen. Depending on what you need, select accordingly the required tools from the menubar. 
+3. Tap the video in the timeline. You will see multiple options appearing at the bottom of the screen. Depending on what you need, select the required tools accordingly from the menubar. 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/Screen%202.jpg)
 
@@ -41,18 +41,18 @@ It is the editing app by Apple to make movie-style videos with ease.
 
     *  Moments/Video/Photos/Albums- Enables you to add the desired footage.
 
-       For advanced features> Click the desired footage in the timeline and then tap +. Then select the desired
+       For advanced features: Click the desired footage in the timeline and tap +. Then select the desired
        footage and tap the three dots for the options: 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
             
-            > Cutaway-Allows you to insert a footage over another. This feature enables you to focus on
-              cutaway clip while the audio of the main footage plays in the background.
+            > Cutaway- Allows you to insert footage over another. This feature enables you to focus 
+              on the cutaway clip while the audio of the main footage plays in the background.
             > Picture in Picture- Enables placing an image inside your video. It is a great tool to
-              watermark your project. Select picture in your timeline, You can drag it
-              to your desired length. Then adjust the position, size and transparency(for transparent
-              images) by clicking the respective icons on the preview screen.
+              watermark your project. Select the 'Picture in Picture' clip in your timeline. You can
+              drag it to your desired length. Then adjust the position, size and transparency(for 
+              transparent images) by clicking the respective icons on the preview screen.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PIP3.jpg)
 
@@ -66,10 +66,10 @@ It is the editing app by Apple to make movie-style videos with ease.
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/GB.jpg)
 
-     *  Backgrounds- Allows you to choose from a variety of backdrops such as Patterns, Gradients and solid
-        colours. You can add footages to this as Picture in Picture or SplitScreen or Green/Blue screen.
-        For advanced features: Select the backdrop from the timeline > Click colour icon in the 
-        preview screen> One or more icon will pop up depending on the background selected> 
+     *  Backgrounds- Allows you to choose from different backdrops such as Patterns, Gradients and solid
+        colours. You can add footage to this as, Picture in Picture, SplitScreen or Green/Blue screen.
+        For advanced features: Select the backdrop from the timeline > Click the colour icon in the 
+        preview screen> One or more colour icons will popup depending on the background selected> 
         Click the respective icons to access the pop up menu to adjust its colour.
 
      *  Audio- Enables to add built-in background music and sound effects. You can also access your files and  
