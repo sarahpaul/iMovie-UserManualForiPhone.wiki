@@ -41,8 +41,8 @@ It is the inbuilt video editor from Apple.
 
     *  Moments/Video/Photos/Albums- Enables you to add the desired footage.
 
-       For advanced features: Click the desired footage in the timeline and tap +. Then select the desired
-       footage and tap the three dots for the options: 
+       For advanced features: Click the desired footage in the timeline and tap +. Then select the clip you
+       want and tap the three dots for the options: 
 
 ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP.jpg)                                                               ![](https://github.com/sarahpaul/iMovie-UserManualForiPhone/blob/main/PicInP2.jpg)                                                              
 
